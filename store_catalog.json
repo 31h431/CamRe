@@ -1,0 +1,68 @@
+{
+  "storeVersion": "v1.2",
+  "apps": [
+    {
+      "id": "camre",
+      "name": {
+        "id": "Remot Kamera",
+        "en": "Camera Remote"
+      },
+      "shortDesc": {
+        "id": "Remote kamera & monitor versi Plus",
+        "en": "Plus wireless camera remote & monitor"
+      },
+      "fullDesc": {
+        "id": "CamRe adalah versi Plus dengan kontrol shutter jarak jauh, pratinjau nirkabel langsung, dan fitur remote kamera lengkap.",
+        "en": "CamRe is the Plus edition with remote shutter control, live wireless preview, and full camera remote tools."
+      },
+      "accent": "#F59E0B",
+      "iconUrl": "",
+      "githubApiLatestUrl": "https://api.github.com/repos/31h431/Camera-Remote/releases/latest",
+      "fallbackDownloadUrl": "https://github.com/31h431/Camera-Remote/releases/download/v2.0.12/Camera.Remote-v2.0.12-release.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.camre.app",
+      "githubUrl": "https://github.com/31h431/Camera-Remote/releases/latest"
+    },
+    {
+      "id": "camview",
+      "name": {
+        "id": "Monitor Kamera",
+        "en": "Camera Monitor"
+      },
+      "shortDesc": {
+        "id": "Monitor kamera nirkabel ringan via Wi-Fi & QR",
+        "en": "Lightweight wireless camera monitor via Wi-Fi & QR"
+      },
+      "fullDesc": {
+        "id": "Monitor Kamera menjadikan ponsel kedua sebagai monitor kamera nirkabel yang ringan melalui Wi-Fi lokal atau hotspot.",
+        "en": "Camera Monitor turns a second Android phone into a lightweight wireless camera monitor over local Wi-Fi or hotspot."
+      },
+      "accent": "#10B981",
+      "iconUrl": "",
+      "githubApiLatestUrl": "https://api.github.com/repos/31h431/Camera-Monitor/releases/latest",
+      "fallbackDownloadUrl": "https://github.com/31h431/Camera-Monitor/releases/download/v1.0.35/Camera.Monitor-v1.0.35-release.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.camview.app",
+      "githubUrl": "https://github.com/31h431/Camera-Monitor/releases/latest"
+    },
+    {
+      "id": "whatsta",
+      "name": {
+        "id": "Whats Gallery",
+        "en": "Whats Gallery"
+      },
+      "shortDesc": {
+        "id": "Simpan dan kelola status WhatsApp dengan cepat",
+        "en": "Save and manage WhatsApp statuses quickly"
+      },
+      "fullDesc": {
+        "id": "Whats Gallery memudahkan Anda melihat, menyimpan, dan merapikan foto serta video status WhatsApp.",
+        "en": "Whats Gallery helps you view, save, and organize WhatsApp photo and video statuses cleanly."
+      },
+      "accent": "#25D366",
+      "iconUrl": "",
+      "githubApiLatestUrl": "https://api.github.com/repos/31h431/Whats-Gallery/releases/latest",
+      "fallbackDownloadUrl": "https://github.com/31h431/Whats-Gallery/releases/download/v2.17.0/Whats.Gallery.v2.17.0.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.whatsappstatus.saver",
+      "githubUrl": "https://github.com/31h431/Whats-Gallery/releases/latest"
+    }
+  ]
+}
